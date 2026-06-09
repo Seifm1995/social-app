@@ -1,0 +1,20 @@
+import React from "react";
+import style from "./PostComment.module.css";
+
+const PostComment = ({ comment }) => {
+  // console.log(comment)
+  if (!comment) return null;
+  let { commentCreator, createdAt, content } = comment;
+
+  return (
+    <div className="w-full my-2 rounded-md border-2 border-slate-900 bg-slate-500 text-white p-3">
+      <div>
+        <div>
+          
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default PostComment;

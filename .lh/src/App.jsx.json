@@ -1,0 +1,66 @@
+{
+    "sourceFile": "src/App.jsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 12,
+            "patches": [
+                {
+                    "date": 1777205022292,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1777205031512,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,8 +12,9 @@\n import Notfound from \"./components/Notfound/Notfound\";\n import CounterContextProvider from \"./Context/CounterContext.jsx\";\n import UserContextProvider from \"./Context/UserContext.jsx\";\n import ProtectedRoute from \"./components/ProtectedRoute/ProtectedRoute\";\n+import PostContextProvider from \"./Context/PostContext.jsx\";\n \n const x = createBrowserRouter([\n   {\n     path: \"\",\n"
+                },
+                {
+                    "date": 1777269123693,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,8 +14,12 @@\n import UserContextProvider from \"./Context/UserContext.jsx\";\n import ProtectedRoute from \"./components/ProtectedRoute/ProtectedRoute\";\n import PostContextProvider from \"./Context/PostContext.jsx\";\n \n+\n+\n+\n+\n const x = createBrowserRouter([\n   {\n     path: \"\",\n     element: <Layout />,\n"
+                },
+                {
+                    "date": 1777269131727,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -13,13 +13,13 @@\n import CounterContextProvider from \"./Context/CounterContext.jsx\";\n import UserContextProvider from \"./Context/UserContext.jsx\";\n import ProtectedRoute from \"./components/ProtectedRoute/ProtectedRoute\";\n import PostContextProvider from \"./Context/PostContext.jsx\";\n+que\n \n \n \n \n-\n const x = createBrowserRouter([\n   {\n     path: \"\",\n     element: <Layout />,\n"
+                },
+                {
+                    "date": 1777269140223,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -13,9 +13,9 @@\n import CounterContextProvider from \"./Context/CounterContext.jsx\";\n import UserContextProvider from \"./Context/UserContext.jsx\";\n import ProtectedRoute from \"./components/ProtectedRoute/ProtectedRoute\";\n import PostContextProvider from \"./Context/PostContext.jsx\";\n-que\n+query\n \n \n \n \n"
+                },
+                {
+                    "date": 1777269145919,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -13,9 +13,9 @@\n import CounterContextProvider from \"./Context/CounterContext.jsx\";\n import UserContextProvider from \"./Context/UserContext.jsx\";\n import ProtectedRoute from \"./components/ProtectedRoute/ProtectedRoute\";\n import PostContextProvider from \"./Context/PostContext.jsx\";\n-query\n+queryc\n \n \n \n \n"
+                },
+                {
+                    "date": 1777269156185,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -13,9 +13,10 @@\n import CounterContextProvider from \"./Context/CounterContext.jsx\";\n import UserContextProvider from \"./Context/UserContext.jsx\";\n import ProtectedRoute from \"./components/ProtectedRoute/ProtectedRoute\";\n import PostContextProvider from \"./Context/PostContext.jsx\";\n-queryc\n+import { QueryClient } from \"@tanstack/react-query\";\n+QueryClientpr\n \n \n \n \n"
+                },
+                {
+                    "date": 1777269163289,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -13,14 +13,14 @@\n import CounterContextProvider from \"./Context/CounterContext.jsx\";\n import UserContextProvider from \"./Context/UserContext.jsx\";\n import ProtectedRoute from \"./components/ProtectedRoute/ProtectedRoute\";\n import PostContextProvider from \"./Context/PostContext.jsx\";\n-import { QueryClient } from \"@tanstack/react-query\";\n-QueryClientpr\n+import { QueryClient, QueryClientProvider } from \"@tanstack/react-query\";\n \n \n \n \n+\n const x = createBrowserRouter([\n   {\n     path: \"\",\n     element: <Layout />,\n"
+                },
+                {
+                    "date": 1777269186828,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -13,9 +13,9 @@\n import CounterContextProvider from \"./Context/CounterContext.jsx\";\n import UserContextProvider from \"./Context/UserContext.jsx\";\n import ProtectedRoute from \"./components/ProtectedRoute/ProtectedRoute\";\n import PostContextProvider from \"./Context/PostContext.jsx\";\n-import { QueryClient, QueryClientProvider } from \"@tanstack/react-query\";\n+import { Queryclient, QueryClientProvider } from \"@tanstack/react-query\";\n \n \n \n \n"
+                },
+                {
+                    "date": 1777269240755,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -13,14 +13,15 @@\n import CounterContextProvider from \"./Context/CounterContext.jsx\";\n import UserContextProvider from \"./Context/UserContext.jsx\";\n import ProtectedRoute from \"./components/ProtectedRoute/ProtectedRoute\";\n import PostContextProvider from \"./Context/PostContext.jsx\";\n-import { Queryclient, QueryClientProvider } from \"@tanstack/react-query\";\n+import { QueryClient, QueryClientProvider } from \"@tanstack/react-query\";\n \n \n \n \n \n+\n const x = createBrowserRouter([\n   {\n     path: \"\",\n     element: <Layout />,\n"
+                },
+                {
+                    "date": 1777269252525,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -19,9 +19,8 @@\n \n \n \n \n-\n const x = createBrowserRouter([\n   {\n     path: \"\",\n     element: <Layout />,\n"
+                },
+                {
+                    "date": 1777269269286,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -15,9 +15,9 @@\n import ProtectedRoute from \"./components/ProtectedRoute/ProtectedRoute\";\n import PostContextProvider from \"./Context/PostContext.jsx\";\n import { QueryClient, QueryClientProvider } from \"@tanstack/react-query\";\n \n-const \n+const q\n \n \n \n const x = createBrowserRouter([\n"
+                },
+                {
+                    "date": 1777269529759,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -53,9 +53,9 @@\n     <>\n       <UserContextProvider>\n         <PostContextProvider>\n           <CounterContextProvider>\n-            <QueryClientProvider client+>\n+            <QueryClientProvider client>\n               <RouterProvider router={x}></RouterProvider>\n             </QueryClientProvider>\n           </CounterContextProvider>\n         </PostContextProvider>\n"
+                }
+            ],
+            "date": 1777205022292,
+            "name": "Commit-0",
+            "content": "import { useState } from \"react\";\nimport reactLogo from \"./assets/react.svg\";\nimport viteLogo from \"./assets/vite.svg\";\nimport heroImg from \"./assets/hero.png\";\nimport \"./App.css\";\nimport { createBrowserRouter, RouterProvider } from \"react-router-dom\";\nimport Layout from \"./components/Layout/Layout\";\nimport Home from \"./components/Home/Home\";\nimport Profile from \"./components/Profile/Profile\";\nimport Login from \"./components/Login/Login\";\nimport Register from \"./components/Register/Register\";\nimport Notfound from \"./components/Notfound/Notfound\";\nimport CounterContextProvider from \"./Context/CounterContext.jsx\";\nimport UserContextProvider from \"./Context/UserContext.jsx\";\nimport ProtectedRoute from \"./components/ProtectedRoute/ProtectedRoute\";\n\nconst x = createBrowserRouter([\n  {\n    path: \"\",\n    element: <Layout />,\n    children: [\n      {\n        index: true,\n        element: (\n          <ProtectedRoute>\n            <Home />\n          </ProtectedRoute>\n        ),\n      },\n      {\n        path: \"profile\",\n        element: (\n          <ProtectedRoute>\n            <Profile />\n          </ProtectedRoute>\n        ),\n      },\n      { path: \"login\", element: <Login /> },\n      { path: \"register\", element: <Register /> },\n      { path: \"*\", element: <Notfound /> },\n    ],\n  },\n]);\n\nfunction App() {\n  const [count, setCount] = useState(0);\n\n  return (\n    <>\n      <UserContextProvider>\n        <PostContextProvider>\n          <CounterContextProvider>\n            <RouterProvider router={x}></RouterProvider>\n          </CounterContextProvider>\n        </PostContextProvider>\n      </UserContextProvider>\n    </>\n  );\n}\n\nexport default App;\n"
+        }
+    ]
+}

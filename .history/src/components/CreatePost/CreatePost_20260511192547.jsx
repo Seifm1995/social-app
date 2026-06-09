@@ -1,0 +1,28 @@
+import React from "react";
+import style from "./CreatePost.module.css";
+
+export default function CreatePost() {
+  return (
+    <>
+      <div className="w-full md:w-[60%] lg:w-[80%] mx-auto bg-slate-200 p-4 rounded-lg my-12 ">
+        <form>
+          <div>
+            <input
+              type="text"
+              className="w-full border-4 border-slate-400 rounded-lg p-4"
+              placeholder="What's on your mind?"
+            />
+          </div>
+          <div className="flex justify-between mt-4">
+            <button
+              type="submit"
+              className="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg"
+            >
+              Post
+            </button>
+          </div>
+        </form>
+      </div>
+    </>
+  );
+}

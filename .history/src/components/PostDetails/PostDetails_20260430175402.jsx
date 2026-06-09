@@ -1,0 +1,29 @@
+import React from "react";
+import style from "./PostDetails.module.css";
+import { useParams } from "react-router-dom";
+
+const PostDetails = () => {
+  let { id } = useParams();
+
+  function getsinglePost() {
+    return axios.get(`https://route-posts.routemisr.com/post/${id}`, {
+      headers: {
+        token: localStorage.getItem("userToken"),
+      },
+    });
+  }
+
+  let{data,isError,isLoading,error} = useQuery({
+    queryKey: ["getSinglePost"],
+    
+  })
+
+
+  return (
+    <div>
+      <h1>post details</h1>
+    </div>
+  );
+};
+
+export default PostDetails;

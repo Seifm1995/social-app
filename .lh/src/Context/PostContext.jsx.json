@@ -1,0 +1,82 @@
+{
+    "sourceFile": "src/Context/PostContext.jsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 16,
+            "patches": [
+                {
+                    "date": 1777205051668,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1777205059915,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,6 @@\n import axios from \"axios\";\r\n+import { createContext } from \"react\";\r\n \r\n export let PostContext = createContext();\r\n \r\n export default function PostContextProvider(props) {\r\n"
+                },
+                {
+                    "date": 1777205224204,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,6 @@\n import axios from \"axios\";\r\n-import { createContext } from \"react\";\r\n-\r\n+import { createContext, useState } from \"react\";\r\n export let PostContext = createContext();\r\n \r\n export default function PostContextProvider(props) {\r\n   function getAllPosts() {\r\n"
+                },
+                {
+                    "date": 1777205234442,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,7 @@\n import axios from \"axios\";\r\n-import { createContext, useState } from \"react\";\r\n+import { createContext } from \"react\";\r\n+\r\n export let PostContext = createContext();\r\n \r\n export default function PostContextProvider(props) {\r\n   function getAllPosts() {\r\n"
+                },
+                {
+                    "date": 1777205385613,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -19,9 +19,9 @@\n       });\r\n   }\r\n \r\n   return (\r\n-    <PostContext.Provider value={{ getAllPosts }}>\r\n-      {props.children}\r\n-    </PostContext.Provider>\r\n+    // <PostContext.Provider value={{ getAllPosts }}>\r\n+    //   {props.children}\r\n+    // </PostContext.Provider>\r\n   );\r\n }\r\n"
+                },
+                {
+                    "date": 1777205392649,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -19,9 +19,9 @@\n       });\r\n   }\r\n \r\n   return (\r\n-    // <PostContext.Provider value={{ getAllPosts }}>\r\n-    //   {props.children}\r\n-    // </PostContext.Provider>\r\n+    <PostContext.Provider value={{ getAllPosts }}>\r\n+      {props.children}\r\n+    </PostContext.Provider>\r\n   );\r\n }\r\n"
+                },
+                {
+                    "date": 1777205638201,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,9 +5,9 @@\n \r\n export default function PostContextProvider(props) {\r\n   function getAllPosts() {\r\n     return axios\r\n-      .get(`https://route-posts.routemisr.com/posts?limit=50`, {\r\n+      .p(`https://route-posts.routemisr.com/posts?limit=50`, {\r\n         headers: {\r\n           token: localStorage.getItem(\"userToken\"),\r\n         },\r\n       })\r\n"
+                },
+                {
+                    "date": 1777205654242,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,9 +5,9 @@\n \r\n export default function PostContextProvider(props) {\r\n   function getAllPosts() {\r\n     return axios\r\n-      .p(`https://route-posts.routemisr.com/posts?limit=50`, {\r\n+      .get(`https://route-posts.routemisr.com/posts?limit=50`, {\r\n         headers: {\r\n           token: localStorage.getItem(\"userToken\"),\r\n         },\r\n       })\r\n"
+                },
+                {
+                    "date": 1777205728272,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -19,9 +19,9 @@\n       });\r\n   }\r\n \r\n   return (\r\n-    <PostContext.Provider value={{ getAllPosts }}>\r\n+    <PostContext.Provider value={{  }}>\r\n       {props.children}\r\n     </PostContext.Provider>\r\n   );\r\n }\r\n"
+                },
+                {
+                    "date": 1777205744092,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -19,9 +19,9 @@\n       });\r\n   }\r\n \r\n   return (\r\n-    <PostContext.Provider value={{  }}>\r\n+    <PostContext.Provider value={{ getAllPosts }}>\r\n       {props.children}\r\n     </PostContext.Provider>\r\n   );\r\n }\r\n"
+                },
+                {
+                    "date": 1777206763530,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -11,9 +11,9 @@\n           token: localStorage.getItem(\"userToken\"),\r\n         },\r\n       })\r\n       .then((res) => {\r\n-        return res.data.data.posts;\r\n+        return res.data.posts;\r\n       })\r\n       .catch((err) => {\r\n         return err;\r\n       });\r\n"
+                },
+                {
+                    "date": 1777206770747,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -11,9 +11,9 @@\n           token: localStorage.getItem(\"userToken\"),\r\n         },\r\n       })\r\n       .then((res) => {\r\n-        return res.data.posts;\r\n+        return res.data.data.posts;\r\n       })\r\n       .catch((err) => {\r\n         return err;\r\n       });\r\n"
+                },
+                {
+                    "date": 1777219801431,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -11,9 +11,9 @@\n           token: localStorage.getItem(\"userToken\"),\r\n         },\r\n       })\r\n       .then((res) => {\r\n-        return res.data.data.posts;\r\n+        return res;\r\n       })\r\n       .catch((err) => {\r\n         return err;\r\n       });\r\n"
+                },
+                {
+                    "date": 1777219813065,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -11,9 +11,9 @@\n           token: localStorage.getItem(\"userToken\"),\r\n         },\r\n       })\r\n       .then((res) => {\r\n-        return res;\r\n+        return res.data.data.posts;\r\n       })\r\n       .catch((err) => {\r\n         return err;\r\n       });\r\n"
+                },
+                {
+                    "date": 1777267244617,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,22 +3,22 @@\n \r\n export let PostContext = createContext();\r\n \r\n export default function PostContextProvider(props) {\r\n-  function getAllPosts() {\r\n-    return axios\r\n-      .get(`https://route-posts.routemisr.com/posts?limit=50`, {\r\n-        headers: {\r\n-          token: localStorage.getItem(\"userToken\"),\r\n-        },\r\n-      })\r\n-      .then((res) => {\r\n-        return res.data.data.posts;\r\n-      })\r\n-      .catch((err) => {\r\n-        return err;\r\n-      });\r\n-  }\r\n+  // function getAllPosts() {\r\n+  //   return axios\r\n+  //     .get(`https://route-posts.routemisr.com/posts?limit=50`, {\r\n+  //       headers: {\r\n+  //         token: localStorage.getItem(\"userToken\"),\r\n+  //       },\r\n+  //     })\r\n+  //     .then((res) => {\r\n+  //       return res.data.data.posts;\r\n+  //     })\r\n+  //     .catch((err) => {\r\n+  //       return err;\r\n+  //     });\r\n+  // }\r\n \r\n   return (\r\n     <PostContext.Provider value={{ getAllPosts }}>\r\n       {props.children}\r\n"
+                },
+                {
+                    "date": 1777267260323,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -19,9 +19,9 @@\n   //     });\r\n   // }\r\n \r\n   return (\r\n-    <PostContext.Provider value={{ getAllPosts }}>\r\n+    // <PostContext.Provider value={{ getAllPosts }}>\r\n       {props.children}\r\n     </PostContext.Provider>\r\n   );\r\n }\r\n"
+                },
+                {
+                    "date": 1777267462063,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -19,9 +19,9 @@\n   //     });\r\n   // }\r\n \r\n   return (\r\n-    // <PostContext.Provider value={{ getAllPosts }}>\r\n+    <PostContext.Provider value={{ /*  */getAllPosts }}>\r\n       {props.children}\r\n     </PostContext.Provider>\r\n   );\r\n }\r\n"
+                }
+            ],
+            "date": 1777205051668,
+            "name": "Commit-0",
+            "content": "import axios from \"axios\";\r\n\r\nexport let PostContext = createContext();\r\n\r\nexport default function PostContextProvider(props) {\r\n  function getAllPosts() {\r\n    return axios\r\n      .get(`https://route-posts.routemisr.com/posts?limit=50`, {\r\n        headers: {\r\n          token: localStorage.getItem(\"userToken\"),\r\n        },\r\n      })\r\n      .then((res) => {\r\n        return res.data.data.posts;\r\n      })\r\n      .catch((err) => {\r\n        return err;\r\n      });\r\n  }\r\n\r\n  return (\r\n    <PostContext.Provider value={{ getAllPosts }}>\r\n      {props.children}\r\n    </PostContext.Provider>\r\n  );\r\n}\r\n"
+        }
+    ]
+}
